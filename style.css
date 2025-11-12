@@ -1,0 +1,90 @@
+@font-face {
+    font-family: 'Loving';
+    src: url('font/Lovingwave.otf') format('opentype'), url('font/Lovingwave.ttf') format('truetype');
+    font-weight: normal;
+    font-size: normal;
+}
+
+@font-face {
+    font-family: 'Paprika';
+    src: url('font/Paprika.otf') format('opentype');
+    font-weight: normal;
+    font-size: normal;
+}
+
+.decoracao-topo {
+    filter: hue-rotate(300deg) saturate(200%) brightness(120%);
+    position: absolute;
+    top: -15px;
+    width: 200px;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Paprika', sans-serif;
+    color: white;
+    background: linear-gradient(to bottom, #F2778D 0%, #F2D0D3 100%);
+}
+
+h1 {
+    color: white;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    font-size: 4em;
+    text-align: center;
+    font-family: 'Loving', Times, serif;
+}
+
+#gamecanvas {
+    background-color: #594246;
+    border: 2px solid white;
+    box-shadow: 
+        0 0 0 5px #F2D0D3,
+        0 0 10px 3px #F2778D inset,
+        0 0 20px 5px #F291A3;
+    border-radius: 12px;
+}
+
+#score {
+    margin: 20px
+}
+
+#restartbuttom {
+    position: relative;
+    margin-top: -10px;
+    padding: 12px 30px;
+    cursor: pointer;
+    background: linear-gradient(145deg, #F291A3, #F2778D);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-family: 'Paprika', cursive;
+    font-size: 1.2em;
+    letter-spacing: 1px;
+    box-shadow:
+        0 4px 8px rgba(0, 0, 0, 0.2),
+        inset 0 -4px 6px rgba(255, 255, 255, 0.2);
+    transition: all 0.25s ease;
+}
+
+#restartbuttom:hover {
+    transform: scale(1.08);
+    box-shadow:
+        0 6px 12px rgba(0, 0, 0, 0.25),
+        inset 0 -4px 6px rgba(255, 255, 255, 0.3);
+    background: linear-gradient(145deg, #F2778D, #F291A3);
+}
+
+#restartbuttom:active {
+    transform: scale(0.97);
+}
